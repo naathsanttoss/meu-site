@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vigilância Epidemiológica da Bahia</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* HEADER */
+header {
+    background: #0c3c78;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* MENU */
+nav {
+    background: #072b57;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* BANNER */
+.banner {
+    background: url('https://images.unsplash.com/photo-1584515933487-779824d29309') no-repeat center;
+    background-size: cover;
+    height: 300px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* SEÇÕES */
+.container {
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+/* BOTÕES */
+button {
+    background: #0c3c78;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #072b57;
+}
+
+/* FOOTER */
+footer {
+    background: #0c3c78;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* IMAGEM DO FOOTER */
+.logo-footer {
+    width: 19%;
+    margin-top: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Vigilância Epidemiológica da Bahia</h1>
+    <p>Secretaria de Saúde do Estado da Bahia</p>
+</header>
+
+<nav>
+    <a href="#">Início</a>
+    <a href="#">Dados Epidemiológicos</a>
+    <a href="#">Boletins</a>
+    <a href="#">Notificação</a>
+    <a href="#">Sistemas</a>
+    <a href="#">Transparência</a>
+    <a href="#">Contato</a>
+</nav>
+
+<div class="banner">
+    Monitoramento e Controle de Doenças no Estado da Bahia
+</div>
+
+<div class="container">
+
+    <!-- SOBRE -->
+    <div class="card">
+        <h2>Sobre a Vigilância Epidemiológica</h2>
+        <p>
+            A Vigilância Epidemiológica tem como objetivo detectar, monitorar e prevenir doenças e agravos,
+            promovendo ações de controle e proteção à saúde da população.
+        </p>
+    </div>
+
+    <!-- ÁREAS DA VIGILÂNCIA -->
+    <div class="grid">
+
+        <div class="card">
+            <h3>🦟 Vigilância das Arboviroses</h3>
+            <p>Dengue, Zika, Chikungunya e outras doenças transmitidas por mosquitos.</p>
+            <button>Saiba mais</button>
+        </div>
+
+        <div class="card">
+            <h3>🕷️ Doenças de Transmissão Vetorial</h3>
+            <p>Controle de doenças transmitidas por vetores.</p>
+            <button>Saiba mais</button>
+        </div>
+
+        <div class="card">
+            <h3>⚰️ Vigilância de Óbito</h3>
+            <p>Análise e investigação de mortalidade.</p>
+            <button>Saiba mais</button>
+        </div>
+
+        <div class="card">
+            <h3>❤️ IST's e HIV</h3>
+            <p>Prevenção e controle de ISTs.</p>
+            <button>Saiba mais</button>
+        </div>
+
+        <div class="card">
+            <h3>💉 Doenças Imunopreveníveis</h3>
+            <p>Doenças evitáveis por vacinação.</p>
+            <button>Saiba mais</button>
+        </div>
+
+        <div class="card">
+            <h3>📈 Doenças Crônicas Transmissíveis</h3>
+            <p>Monitoramento contínuo de doenças.</p>
+            <button>Saiba mais</button>
+        </div>
+
+        <div class="card">
+            <h3>🧪 Imunizações</h3>
+            <p>Ações e campanhas de vacinação.</p>
+            <button>Saiba mais</button>
+        </div>
+
+        <div class="card">
+            <h3>💧 Doenças Hídricas e Alimentares</h3>
+            <p>Transmissão por água e alimentos.</p>
+            <button>Saiba mais</button>
+        </div>
+
+        <div class="card">
+            <h3>📊 Agravos Não Transmissíveis</h3>
+            <p>Doenças crônicas e fatores de risco.</p>
+            <button>Saiba mais</button>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 - Governo do Estado da Bahia | Vigilância Epidemiológica</p>
+    
+    <img src="logo.divep.png" alt="Logos" class="logo-footer">
+</footer>
+</body>
+</html>
